@@ -206,7 +206,7 @@ window.PORTFOLIO_CONFIG = {
         when: "Apr 2025 – Present",
         body: "A 10-type misconception taxonomy combining AST diffing with live execution to give targeted feedback on student SQL queries. First-author manuscript in preparation for IEEE Transactions on Learning Technologies.",
         pills: ["NLP", "SQL", "EdTech", "IEEE TLT"],
-        cta: { label: "Live Demo", href: "#" },
+        cta: { label: "Live Demo", href: "https://sql-query-feedback-system.onrender.com/" },
       },
     ],
   },
