@@ -40,35 +40,4 @@ section {
   max-width: 600px;
 }
 
-/* ========== RESPONSIVE ==========
- * Section-specific responsive rules live alongside their components,
- * but the cross-cutting breakpoints live here so they're easy to find.
- */
-@media (max-width: 900px) {
-  .nav-links { display: none; }
-  .menu-btn  { display: inline-flex; }
-
-  .hero-socials { top: auto; bottom: 70px; right: 28px; }
-
-  .about       { grid-template-columns: 1fr; gap: 40px; }
-  .avatar-stack { flex-direction: row; align-items: center; justify-content: flex-start; gap: 24px; }
-
-  .skill-grid,
-  .proj-grid,
-  .research-grid,
-  .edu-grid    { grid-template-columns: 1fr; }
-
-  .about-stats { grid-template-columns: 1fr 1fr; }
-
-  .contact-card { padding: 48px 24px; }
-
-  section      { padding: 80px 0; }
-  .hero-meta   { gap: 18px; }
-}
-
-@media (max-width: 520px) {
-  .wrap         { padding: 0 20px; }
-  .hero-cta     { width: 100%; }
-  .btn          { flex: 1; justify-content: center; }
-  .hero-socials { right: 20px; }
-}
+/* All responsive rules live in assets/css/responsive.css (loaded last). */

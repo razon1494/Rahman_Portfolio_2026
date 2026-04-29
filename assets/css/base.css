@@ -17,6 +17,11 @@ body {
   overflow-x: hidden;
 }
 
+/* Belt-and-braces guard: nothing should ever exceed the viewport horizontally.
+   Without this, an unexpected wide element forces the browser to zoom out on mobile,
+   making the whole layout look "desktop-shaped" on a phone. */
+img, svg, video { max-width: 100%; height: auto; }
+
 ::selection { background: var(--teal); color: #04241F; }
 
 a      { color: inherit; text-decoration: none; }
