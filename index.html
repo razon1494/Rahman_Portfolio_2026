@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mohammad Arifur Rahman — ML Engineer &amp; Researcher</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+
+  <!-- Stylesheets — ordered: tokens -> base -> layout -> components -> nav -> hero -> sections -->
+  <link rel="stylesheet" href="assets/css/theme.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/nav.css">
+  <link rel="stylesheet" href="assets/css/hero.css">
+  <link rel="stylesheet" href="assets/css/sections.css">
+</head>
+<body>
+
+  <!-- ============== NAV ============== -->
+  <nav class="nav" id="nav">
+    <div class="wrap nav-inner">
+      <a href="#hero" class="brand">
+        <span class="brand-mark" id="brandMark">M</span>
+        <span id="brandFull">Mohammad A. Rahman</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <!-- Links rendered by render.js -->
+      </div>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+        <svg id="menuIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6"  x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <!-- Links rendered by render.js -->
+    </div>
+  </nav>
+
+  <!-- ============== HERO ============== -->
+  <header id="hero" class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-grid-overlay"></div>
+    <svg class="hero-net" id="heroNet" preserveAspectRatio="none"></svg>
+
+    <div class="hero-socials" id="heroSocials">
+      <!-- Socials rendered by render.js -->
+    </div>
+
+    <div class="wrap" id="heroWrap">
+      <!-- Hero content rendered by render.js -->
+    </div>
+  </header>
+
+  <!-- ============== ABOUT ============== -->
+  <section id="about">
+    <div class="wrap" id="aboutWrap"></div>
+  </section>
+
+  <!-- ============== SKILLS ============== -->
+  <section id="skills">
+    <div class="wrap" id="skillsWrap"></div>
+  </section>
+
+  <!-- ============== PROJECTS ============== -->
+  <section id="projects">
+    <div class="wrap" id="projectsWrap"></div>
+  </section>
+
+  <!-- ============== RESEARCH ============== -->
+  <section id="research">
+    <div class="wrap" id="researchWrap"></div>
+  </section>
+
+  <!-- ============== EXPERIENCE ============== -->
+  <section id="experience">
+    <div class="wrap" id="experienceWrap"></div>
+  </section>
+
+  <!-- ============== EDUCATION ============== -->
+  <section id="education">
+    <div class="wrap" id="educationWrap"></div>
+  </section>
+
+  <!-- ============== CONTACT ============== -->
+  <section id="contact">
+    <div class="wrap" id="contactWrap"></div>
+  </section>
+
+  <!-- ============== BACK TO TOP ============== -->
+  <button class="top-btn" id="topBtn" aria-label="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="12" y1="19" x2="12" y2="5"/>
+      <polyline points="5 12 12 5 19 12"/>
+    </svg>
+  </button>
+
+  <!-- Scripts: config first (data), then render (paints DOM), then interactions -->
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/render.js"></script>
+  <script src="assets/js/interactions.js"></script>
+</body>
+</html>
