@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -10,15 +11,15 @@
     (function () {
       try {
         var t = localStorage.getItem('theme');
-        if (t === 'light' || t === 'dark') {
-          document.documentElement.dataset.theme = t;
-        }
-      } catch (_) {}
+        document.documentElement.dataset.theme = (t === 'dark') ? 'dark' : 'light';
+      } catch (_) { }
     })();
   </script>
-  <meta name="description" content="Mohammad Arifur Rahman — ML Researcher & Engineer. First-author at ICWL 2026 (Springer LNCS), with two preprints under review. M.S. CS at Anderson University (4.00 GPA). Trustworthy AI, NLP, GNNs, and privacy.">
+  <meta name="description"
+    content="Mohammad Arifur Rahman — ML Researcher & Engineer. First-author at ICWL 2026 (Springer LNCS), with two preprints under review. M.S. CS at Anderson University (4.00 GPA). Trustworthy AI, NLP, GNNs, and privacy.">
   <meta property="og:title" content="Mohammad Arifur Rahman — ML Researcher & Engineer">
-  <meta property="og:description" content="First-author at ICWL 2026 (Springer LNCS). Trustworthy AI · NLP · GNNs · Privacy. 4 years production ML + 4.00 graduate GPA.">
+  <meta property="og:description"
+    content="First-author at ICWL 2026 (Springer LNCS). Trustworthy AI · NLP · GNNs · Privacy. 4 years production ML + 4.00 graduate GPA.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ari-fur.com/">
 
@@ -40,6 +41,7 @@
   <!-- Loaded LAST so its media queries can override component CSS via source order. -->
   <link rel="stylesheet" href="assets/css/responsive.css">
 </head>
+
 <body>
 
   <!-- ============== NAV ============== -->
@@ -57,10 +59,11 @@
           <!-- sun + moon icons injected by render.js -->
         </button>
         <button class="menu-btn" id="menuBtn" aria-label="Open menu">
-          <svg id="menuIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-            <line x1="3" y1="6"  x2="21" y2="6"/>
-            <line x1="3" y1="12" x2="21" y2="12"/>
-            <line x1="3" y1="18" x2="21" y2="18"/>
+          <svg id="menuIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
           </svg>
         </button>
       </div>
@@ -132,9 +135,10 @@
 
   <!-- ============== BACK TO TOP ============== -->
   <button class="top-btn" id="topBtn" aria-label="Back to top">
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-      <line x1="12" y1="19" x2="12" y2="5"/>
-      <polyline points="5 12 12 5 19 12"/>
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+      stroke-linecap="round" stroke-linejoin="round">
+      <line x1="12" y1="19" x2="12" y2="5" />
+      <polyline points="5 12 12 5 19 12" />
     </svg>
   </button>
 
@@ -143,4 +147,5 @@
   <script src="assets/js/render.js"></script>
   <script src="assets/js/interactions.js"></script>
 </body>
+
 </html>
