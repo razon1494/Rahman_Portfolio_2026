@@ -36,7 +36,7 @@ window.PORTFOLIO_CONFIG = {
 
     // Buttons under the tagline
     primaryCta:   { label: "See Publications", href: "#publications" },
-    secondaryCta: { label: "Download Resume",  href: "assets/docs/Arifur-Rahman-Resume.pdf" },
+    secondaryCta: { label: "Resume",  href: "assets/docs/Arifur-Rahman-Resume.pdf" },
   },
 
   /* ---------- SOCIAL LINKS (hero + contact) ---------- */
@@ -74,11 +74,9 @@ window.PORTFOLIO_CONFIG = {
       "I'm finishing my **M.S. in Computer Science at Anderson University** (CGPA 4.00/4.00, Dec 2026) with a **first-author paper accepted at ICWL 2026 (Springer LNCS)** and two manuscripts under review. I collaborate on research with **Dr. Hasan M. Jamil (University of Idaho)**. Previously, four years shipping ML and backend services at **rokomari.com** — one of Bangladesh's largest e-commerce platforms.",
     ],
 
-    stats: [
-      { value: "1",    label: "PEER-REVIEWED PAPER" },
-      { value: "2",    label: "PREPRINTS UNDER REVIEW" },
-      { value: "4.00", unit: " / 4", label: "GRADUATE GPA" },
-    ],
+    // Stat boxes intentionally omitted — hero's own meta strip already carries
+    // these numbers. Re-populate when the counts become exceptional on their own.
+    stats: [],
   },
 
   /* ---------- PUBLICATIONS (centerpiece) ----------

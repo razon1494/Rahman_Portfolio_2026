@@ -75,7 +75,7 @@
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 18px 20px;
-  background: rgba(30,41,59,0.4);
+  background: var(--card-glass);
 }
 .stat .v {
   font-size: 26px; font-weight: 700;
@@ -461,8 +461,8 @@ footer {
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
   background:
-    linear-gradient(90deg, rgba(0,180,166,0.06), rgba(0,180,166,0) 40%),
-    rgba(30, 41, 59, 0.45);
+    linear-gradient(90deg, var(--teal-soft), transparent 40%),
+    var(--card-glass);
   backdrop-filter: blur(6px);
   overflow: hidden;
 }
@@ -654,7 +654,7 @@ footer {
 .interest {
   display: flex; align-items: flex-start; gap: 18px;
   padding: 20px 22px;
-  background: rgba(30, 41, 59, 0.4);
+  background: var(--card-glass);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
   transition: border-color 200ms, transform 200ms, background 200ms;
@@ -662,7 +662,7 @@ footer {
 .interest:hover {
   border-color: var(--teal-line);
   transform: translateY(-2px);
-  background: rgba(30, 41, 59, 0.6);
+  background: var(--card);
 }
 .interest-num {
   color: var(--teal);

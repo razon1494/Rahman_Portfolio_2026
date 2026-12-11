@@ -14,7 +14,7 @@
   const nav = document.getElementById('nav');
   const topBtn = document.getElementById('topBtn');
   const allNavLinks = document.querySelectorAll('[data-section]');
-  const sections = ['about', 'skills', 'projects', 'research', 'experience', 'education', 'contact']
+  const sections = ['about', 'publications', 'interests', 'projects', 'skills', 'experience', 'education', 'contact']
     .map(id => document.getElementById(id))
     .filter(Boolean);
 
@@ -150,5 +150,22 @@
     init();
     requestAnimationFrame(frame);
   })();
+
+  /* ============ THEME TOGGLE ============
+   * Dark is the default. Saved choice lives in localStorage['theme'].
+   * The initial theme is applied inline in <head> (see index.html) to avoid
+   * a flash on load; here we just wire the toggle click. */
+  const themeBtn = document.getElementById('themeToggle');
+  if (themeBtn) {
+    themeBtn.addEventListener('click', () => {
+      const html = document.documentElement;
+      const next = html.dataset.theme === 'light' ? 'dark' : 'light';
+      html.dataset.theme = next;
+      try { localStorage.setItem('theme', next); } catch (_) {}
+    });
+  }
+  // Enable smooth transitions only after first paint so the initial render
+  // doesn't flicker between the two themes.
+  requestAnimationFrame(() => document.documentElement.classList.add('theme-ready'));
 
 })();

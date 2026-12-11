@@ -27,8 +27,8 @@
   position: absolute; inset: 0; z-index: -1;
   pointer-events: none;
   background-image:
-    linear-gradient(rgba(36,48,68,0.22) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(36,48,68,0.22) 1px, transparent 1px);
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
   background-size: 56px 56px;
   mask-image: radial-gradient(ellipse at center, #000 0%, transparent 70%);
   -webkit-mask-image: radial-gradient(ellipse at center, #000 0%, transparent 70%);
@@ -59,7 +59,7 @@
   font-size: clamp(44px, 7.4vw, 92px);
   line-height: 1.02; letter-spacing: -0.035em;
   font-weight: 800; margin: 0 0 18px;
-  background: linear-gradient(180deg, #FFFFFF 0%, #C7D2E1 100%);
+  background: linear-gradient(180deg, var(--hero-grad-top) 0%, var(--hero-grad-bot) 100%);
   -webkit-background-clip: text; background-clip: text;
   color: transparent;
 }

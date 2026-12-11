@@ -1,12 +1,16 @@
 /* ============================================================================
  * THEME — design tokens. Edit this file to recolor / restyle the whole site.
  *
+ *  Both light + dark themes live here. Dark is default; `<html data-theme="light">`
+ *  switches to light. interactions.js persists the choice in localStorage.
+ *
  *  Color palette:    backgrounds, cards, borders, text, teal accent
  *  Typography:       font stacks
  *  Geometry:         radii, max content width
  *  Shadows:          card resting + hover
  * ==========================================================================*/
 
+/* ---------------- DARK (default) ---------------- */
 :root {
   /* Backgrounds */
   --bg:            #0F172A;
@@ -15,6 +19,7 @@
   /* Surfaces */
   --card:          #1E293B;
   --card-2:        #243044;
+  --card-glass:    rgba(30, 41, 59, 0.45);
 
   /* Borders */
   --border:        #243044;
@@ -25,11 +30,25 @@
   --text-dim:      #94A3B8;
   --text-mute:     #64748B;
 
-  /* Accent (the teal) — change these three to recolor the whole site. */
+  /* Accent (the teal) — change these to recolor the whole site. */
   --teal:          #00B4A6;
   --teal-soft:     rgba(0, 180, 166, 0.12);
   --teal-line:     rgba(0, 180, 166, 0.35);
   --teal-glow:     0 0 0 3px rgba(0, 180, 166, 0.18);
+  --on-teal:       #04241F;             /* text color on teal buttons */
+  --pill-text:     #5EE6D8;             /* brighter teal for dark-bg pills */
+
+  /* Hero name gradient (top → bottom) */
+  --hero-grad-top: #FFFFFF;
+  --hero-grad-bot: #C7D2E1;
+
+  /* Hero grid overlay lines */
+  --grid-line:     rgba(36, 48, 68, 0.22);
+
+  /* Component backgrounds */
+  --icon-btn-bg:   rgba(30, 41, 59, 0.6);
+  --top-btn-bg:    rgba(30, 41, 59, 0.85);
+  --menu-bg:       rgba(11, 18, 34, 0.96);
 
   /* Geometry */
   --radius:        8px;
@@ -43,4 +62,56 @@
   /* Fonts (loaded in index.html — change there too if swapping families) */
   --font-sans: 'Inter', system-ui, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+
+/* ---------------- LIGHT ---------------- */
+:root[data-theme="light"] {
+  /* Backgrounds — warm off-white, not pure white */
+  --bg:            #F7F8FB;
+  --bg-2:          #FFFFFF;
+
+  /* Surfaces */
+  --card:          #FFFFFF;
+  --card-2:        #F1F5F9;
+  --card-glass:    rgba(255, 255, 255, 0.72);
+
+  /* Borders */
+  --border:        #E2E8F0;
+  --border-strong: #CBD5E1;
+
+  /* Text */
+  --text:          #0F172A;
+  --text-dim:      #475569;
+  --text-mute:     #64748B;
+
+  /* Accent — slightly deeper teal for better contrast on light bg */
+  --teal:          #008B80;
+  --teal-soft:     rgba(0, 139, 128, 0.10);
+  --teal-line:     rgba(0, 139, 128, 0.30);
+  --teal-glow:     0 0 0 3px rgba(0, 139, 128, 0.14);
+  --on-teal:       #FFFFFF;
+  --pill-text:     #006961;
+
+  /* Hero name gradient — darker, readable on light bg */
+  --hero-grad-top: #0F172A;
+  --hero-grad-bot: #3B4A6A;
+
+  /* Grid lines slightly visible on light */
+  --grid-line:     rgba(100, 116, 139, 0.14);
+
+  /* Component backgrounds */
+  --icon-btn-bg:   rgba(255, 255, 255, 0.9);
+  --top-btn-bg:    rgba(255, 255, 255, 0.95);
+  --menu-bg:       rgba(255, 255, 255, 0.97);
+
+  /* Lighter shadows for light mode */
+  --shadow:        0 1px 0 rgba(0,0,0,0.02) inset, 0 6px 20px -8px rgba(15,23,42,0.08);
+  --shadow-hover:  0 1px 0 rgba(0,0,0,0.02) inset, 0 14px 32px -12px rgba(0,139,128,0.20), 0 8px 24px -10px rgba(15,23,42,0.10);
+}
+
+/* Smooth theme transition — but not on page load (handled by JS to avoid flash) */
+html.theme-ready body,
+html.theme-ready body * {
+  transition: background-color 240ms ease, border-color 240ms ease, color 180ms ease;
 }

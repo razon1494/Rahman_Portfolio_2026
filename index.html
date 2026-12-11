@@ -4,6 +4,18 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Mohammad Arifur Rahman — ML Researcher &amp; Engineer</title>
+
+  <!-- Apply saved theme BEFORE any CSS/paint to avoid a flash of the wrong palette. -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') {
+          document.documentElement.dataset.theme = t;
+        }
+      } catch (_) {}
+    })();
+  </script>
   <meta name="description" content="Mohammad Arifur Rahman — ML Researcher & Engineer. First-author at ICWL 2026 (Springer LNCS), with two preprints under review. M.S. CS at Anderson University (4.00 GPA). Trustworthy AI, NLP, GNNs, and privacy.">
   <meta property="og:title" content="Mohammad Arifur Rahman — ML Researcher & Engineer">
   <meta property="og:description" content="First-author at ICWL 2026 (Springer LNCS). Trustworthy AI · NLP · GNNs · Privacy. 4 years production ML + 4.00 graduate GPA.">
@@ -40,13 +52,18 @@
       <div class="nav-links" id="navLinks">
         <!-- Links rendered by render.js -->
       </div>
-      <button class="menu-btn" id="menuBtn" aria-label="Open menu">
-        <svg id="menuIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-          <line x1="3" y1="6"  x2="21" y2="6"/>
-          <line x1="3" y1="12" x2="21" y2="12"/>
-          <line x1="3" y1="18" x2="21" y2="18"/>
-        </svg>
-      </button>
+      <div class="nav-right">
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+          <!-- sun + moon icons injected by render.js -->
+        </button>
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+          <svg id="menuIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6"  x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
     </div>
     <div class="mobile-menu" id="mobileMenu">
       <!-- Links rendered by render.js -->
