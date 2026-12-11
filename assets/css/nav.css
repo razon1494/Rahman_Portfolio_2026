@@ -114,8 +114,10 @@
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
   border-bottom: 1px solid var(--border);
-  transform: translateY(-110%);
-  transition: transform 280ms cubic-bezier(.4, .0, .2, 1);
+  /* Keep it fully off-screen when closed regardless of its own height — a plain
+     translateY(-100%) can still leak into the viewport if the menu is tall. */
+  transform: translateY(calc(-100% - 100vh));
+  transition: transform 320ms cubic-bezier(.4, .0, .2, 1);
   padding: 14px 28px 22px;
 }
 .mobile-menu.open { transform: translateY(0); }
