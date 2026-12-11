@@ -39,11 +39,17 @@ window.PORTFOLIO_CONFIG = {
     secondaryCta: { label: "Resume",  href: "assets/docs/Arifur-Rahman-Resume.pdf" },
   },
 
-  /* ---------- SOCIAL LINKS (hero + contact) ---------- */
+  /* ---------- SOCIAL LINKS (hero + contact) ----------
+   * Academic links render only when URL is set. Paste your real profile URLs
+   * below to surface Google Scholar / ORCID / Semantic Scholar icons in the
+   * hero and contact sections. */
   socials: {
-    github:   "https://github.com/razon1494",
-    linkedin: "https://www.linkedin.com/in/arif-ur-ml",
-    email:    "rahman.arif.cse@gmail.com",
+    github:          "https://github.com/razon1494",
+    linkedin:        "https://www.linkedin.com/in/arif-ur-ml",
+    email:           "rahman.arif.cse@gmail.com",
+    scholar:         "",   // e.g. "https://scholar.google.com/citations?user=YOUR_ID"
+    orcid:           "",   // e.g. "https://orcid.org/0000-0000-0000-0000"
+    semanticScholar: "",   // e.g. "https://www.semanticscholar.org/author/YOUR_ID"
   },
 
   /* ---------- NEWS RIBBON (thin horizontal strip under the hero) ---------- */
@@ -107,6 +113,14 @@ window.PORTFOLIO_CONFIG = {
           { label: "Code",      href: "https://github.com/razon1494", kind: "code" },
           { label: "Live Demo", href: "https://sql-query-feedback-system.onrender.com/", kind: "demo" },
         ],
+        bibtex: `@inproceedings{rahman2026evisql,
+  author    = {Rahman, Mohammad Arifur and Jamil, Hasan M.},
+  title     = {Auditable {SQL} Feedback Through Evidence-Gated Misconception Diagnosis},
+  booktitle = {Proceedings of the 25th International Conference on Web-Based Learning (ICWL 2026)},
+  series    = {Lecture Notes in Computer Science},
+  publisher = {Springer},
+  year      = {2026}
+}`,
       },
       {
         status: "under_review",
@@ -177,9 +191,9 @@ window.PORTFOLIO_CONFIG = {
         title: "Prompt Learning under Domain Shift — CLIP + CoOp",
         body:  "CoOp soft-prompt learning on CLIP ViT-B/16 (custom text encoder verified to exact parity with CLIP's). Leave-one-domain-out evaluation on PACS and OfficeHome with 3 seeds and bootstrap 95% CIs.",
         highlights: [
-          "OfficeHome 84.0% vs. 82.8% zero-shot",
-          "PACS sketch 87.8% vs. 89.4% — learned prompts overfit source style",
-          "Per-domain slices reveal failure modes aggregate accuracy hides",
+          "Per-domain slices reveal failure modes that aggregate accuracy hides",
+          "OfficeHome: 84.0% vs. 82.8% zero-shot (3-seed bootstrap 95% CIs)",
+          "On PACS sketch (87.8% vs. 89.4%), identified source-style overfit — a reproducible negative result",
         ],
         pills: ["CLIP", "CoOp", "Domain Gen", "PyTorch"],
         link:  "https://github.com/razon1494",
@@ -278,8 +292,14 @@ window.PORTFOLIO_CONFIG = {
         title:   "Software Engineer",
         company: "rokomari.com",
         place:   "Dhaka, Bangladesh",
-        body:    "Built data-driven ML pipelines for customer behavior analysis at one of Bangladesh's largest e-commerce platforms, using large-scale transactional data. Developed and evaluated predictive models for customer profiling and recommendation quality, with emphasis on feature engineering and model evaluation.",
-        pills:   ["ML Pipelines", "Recommendations", "Customer Profiling", "Python"],
+        context: "4 years at one of Bangladesh's largest e-commerce platforms.",
+        bullets: [
+          "Built data-driven **ML pipelines for customer behavior analysis** on large-scale transactional data, powering downstream personalization and marketing systems.",
+          "Developed and evaluated **predictive models for customer profiling** and recommendation quality, with explicit focus on feature engineering, calibration, and holdout evaluation.",
+          "Shipped and maintained **backend services** supporting the storefront and order flow — balanced research-grade model work with production reliability.",
+          "Partnered with product and analytics teams to translate business questions into measurable modeling problems and reproducible experiments.",
+        ],
+        pills:   ["ML Pipelines", "Recommendations", "Customer Profiling", "Python", "Backend"],
       },
     ],
   },

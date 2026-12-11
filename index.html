@@ -23,6 +23,66 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ari-fur.com/">
 
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
+  <!-- Structured data (Schema.org) — helps Google Scholar / rich-result indexing.
+       Person + the ICWL 2026 ScholarlyArticle. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://ari-fur.com/#person",
+        "name": "Mohammad Arifur Rahman",
+        "givenName": "Mohammad Arifur",
+        "familyName": "Rahman",
+        "url": "https://ari-fur.com/",
+        "image": "https://ari-fur.com/assets/images/rahman.jpeg",
+        "jobTitle": "ML Researcher & Engineer",
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "Anderson University",
+          "address": "Anderson, SC, USA"
+        },
+        "sameAs": [
+          "https://github.com/razon1494",
+          "https://www.linkedin.com/in/arif-ur-ml"
+        ],
+        "knowsAbout": [
+          "Trustworthy Machine Learning",
+          "Natural Language Processing",
+          "Large Language Models",
+          "Graph Neural Networks",
+          "Adversarial Robustness",
+          "Privacy-Preserving ML"
+        ]
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "headline": "Auditable SQL Feedback Through Evidence-Gated Misconception Diagnosis",
+        "name": "Auditable SQL Feedback Through Evidence-Gated Misconception Diagnosis",
+        "author": [
+          { "@type": "Person", "name": "Mohammad Arifur Rahman", "@id": "https://ari-fur.com/#person" },
+          { "@type": "Person", "name": "Hasan M. Jamil" }
+        ],
+        "isPartOf": {
+          "@type": "PublicationIssue",
+          "isPartOf": {
+            "@type": "Periodical",
+            "name": "Lecture Notes in Computer Science",
+            "publisher": { "@type": "Organization", "name": "Springer" }
+          }
+        },
+        "datePublished": "2026",
+        "inLanguage": "en",
+        "about": ["NLP", "EdTech", "SQL", "Evaluation", "Auditability"]
+      }
+    ]
+  }
+  </script>
+
   <!-- Fonts: Inter for body, JetBrains Mono for citation/code, Fraunces display for section numerals -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

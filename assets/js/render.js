@@ -49,6 +49,10 @@
     sparkle:      '<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l1.8 5.2L19 9l-5.2 1.8L12 16l-1.8-5.2L5 9l5.2-1.8L12 2z"/></svg>',
     sun:          '<svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>',
     moon:         '<svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>',
+    scholar:      '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2L1 8l4 2.18v6L12 20l7-3.82v-6l2-1.09V17h2V8L12 2zm6.82 6L12 11.72 5.18 8 12 4.28 18.82 8zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/></svg>',
+    orcid:        '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12s5.37 12 12 12 12-5.37 12-12S18.63 0 12 0zM7.37 18.63H5.63V7.37h1.75v11.26zM6.5 6.33c-.63 0-1.13-.5-1.13-1.13 0-.63.5-1.13 1.13-1.13.63 0 1.13.5 1.13 1.13 0 .63-.5 1.13-1.13 1.13zm12.13 12.3h-3.94V7.37h3.75c3.44 0 5 2.37 5 5.63 0 3.57-2.25 5.63-4.81 5.63zm-.19-9.75H17.1v8.13h1.44c2 0 3.09-1.37 3.09-4.06 0-2.5-1.13-4.07-3.19-4.07z"/></svg>',
+    s2:           '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M9 7h7M9 11h5"/></svg>',
+    cite:         '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21v-4a4 4 0 0 1 4-4h4"/><path d="M7 7v4M11 7v4"/><path d="M21 21v-4a4 4 0 0 0-4-4h-4"/><path d="M17 7v4M21 7v4"/></svg>',
     /* Skill-card icons — lookup by config "icon" key. */
     skill: {
       nlp:   '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v12H5.5L4 17.5V4z"/><line x1="8" y1="9" x2="16" y2="9"/><line x1="8" y1="12" x2="13" y2="12"/></svg>',
@@ -94,9 +98,15 @@
 
   function renderHeroSocials() {
     const s = C.socials;
+    const opt = (url, label, icon) => url
+      ? `<a class="icon-btn" href="${esc(url)}" target="_blank" rel="noopener" aria-label="${esc(label)}">${icon}</a>`
+      : '';
     const html = `
       <a class="icon-btn" href="${esc(s.github)}" target="_blank" rel="noopener" aria-label="GitHub">${ICONS.github}</a>
       <a class="icon-btn" href="${esc(s.linkedin)}" target="_blank" rel="noopener" aria-label="LinkedIn">${ICONS.linkedin}</a>
+      ${opt(s.scholar,         'Google Scholar',   ICONS.scholar)}
+      ${opt(s.orcid,           'ORCID',            ICONS.orcid)}
+      ${opt(s.semanticScholar, 'Semantic Scholar', ICONS.s2)}
       <a class="icon-btn" href="mailto:${esc(s.email)}" aria-label="Email">${ICONS.mailSm}</a>
     `;
     set('heroSocials', html);
@@ -201,6 +211,11 @@
         return `<a class="pub-link" href="${esc(l.href)}" target="_blank" rel="noopener">${ic} ${esc(l.label)}</a>`;
       }).join('');
 
+      const bibtexBlock = pub.bibtex ? `
+          <details class="pub-bibtex">
+            <summary>${ICONS.cite} BibTeX</summary>
+            <pre><code>${esc(pub.bibtex)}</code></pre>
+          </details>` : '';
       return `
         <article class="pub reveal pub--${esc(pub.status)}">
           <div class="pub-top">
@@ -216,6 +231,7 @@
             <div class="pub-pills">${pills}</div>
             <div class="pub-links">${links}</div>
           </div>
+          ${bibtexBlock}
         </article>
       `;
     }).join('');
@@ -329,16 +345,24 @@
   function renderExperience() {
     const e = C.experience;
 
-    const items = e.items.map(it => `
-      <div class="tl-item">
-        <div class="tl-time">${esc(it.when)}</div>
-        <h3>${esc(it.title)} <span class="at">— ${esc(it.company)}</span>${it.place ? ` <span class="at">· ${esc(it.place)}</span>` : ''}</h3>
-        <p>${esc(it.body)}</p>
-        <div class="pill-row">
-          ${it.pills.map(t => `<span class="pill dim">${esc(t)}</span>`).join('')}
+    const items = e.items.map(it => {
+      const body = (it.bullets && it.bullets.length)
+        ? `${it.context ? `<p class="tl-context">${richText(it.context)}</p>` : ''}
+           <ul class="tl-bullets">
+             ${it.bullets.map(b => `<li>${richText(b)}</li>`).join('')}
+           </ul>`
+        : `<p>${esc(it.body || '')}</p>`;
+      return `
+        <div class="tl-item">
+          <div class="tl-time">${esc(it.when)}</div>
+          <h3>${esc(it.title)} <span class="at">— ${esc(it.company)}</span>${it.place ? ` <span class="at">· ${esc(it.place)}</span>` : ''}</h3>
+          ${body}
+          <div class="pill-row">
+            ${it.pills.map(t => `<span class="pill dim">${esc(t)}</span>`).join('')}
+          </div>
         </div>
-      </div>
-    `).join('');
+      `;
+    }).join('');
 
     set('experienceWrap', `
       <div class="section-head reveal">
