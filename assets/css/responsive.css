@@ -29,11 +29,24 @@
   /* Single-column grids */
   .skill-grid,
   .proj-grid,
-  .research-grid,
   .edu-grid    { grid-template-columns: 1fr; }
+
+  /* Interests: 2-col → 1-col on tablet */
+  .interest-grid { grid-template-columns: 1fr; }
 
   /* About stats: 3-up → 2-up */
   .about-stats { grid-template-columns: 1fr 1fr; }
+
+  /* Publications: tighten padding */
+  .pub { padding: 26px 24px; }
+  .pub-title { font-size: 20px; }
+  .pub-venue { margin-left: 0; width: 100%; order: 10; }
+
+  /* News ribbon: wrap items */
+  .news-inner { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .news-label { border-right: 0; padding-right: 0; padding-bottom: 8px;
+                border-bottom: 1px solid var(--border); width: 100%; }
+  .news-items { gap: 14px 24px; }
 
   /* Section spacing */
   section       { padding: 80px 0; }
@@ -124,11 +137,24 @@
   .proj h3 { font-size: 17.5px; }
   .proj-pills { max-width: 60%; }
 
-  /* Research cards */
-  .research { padding: 24px; }
-  .research h3 { font-size: 19px; }
-  .research-meta { font-size: 12.5px; }
-  .research p { font-size: 14.5px; }
+  /* Publications: mobile tightening */
+  .pub { padding: 22px 20px; }
+  .pub-title { font-size: 18.5px; }
+  .pub-body  { font-size: 14px; }
+  .pub-highlights li { font-size: 12.5px; padding-left: 18px; }
+  .pub-authors { font-size: 12px; }
+  .pub-top { gap: 8px; }
+  .pub-foot { flex-direction: column; align-items: flex-start; gap: 12px; }
+
+  /* Research interests: mobile */
+  .interest       { padding: 16px 18px; gap: 14px; }
+  .interest-body h3 { font-size: 15px; }
+  .interest-body p  { font-size: 13px; }
+
+  /* News ribbon: mobile */
+  #news { padding: 16px 0; }
+  .news-inner { padding: 12px 14px; }
+  .news-item  { font-size: 13px; }
 
   /* Timeline: tighter indent */
   .timeline { padding-left: 22px; }

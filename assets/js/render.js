@@ -45,8 +45,11 @@
     githubBtn:    '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.27-5.23-5.66 0-1.25.45-2.27 1.18-3.07-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.17.91-.25 1.89-.38 2.86-.38.97 0 1.95.13 2.86.38 2.18-1.48 3.14-1.17 3.14-1.17.62 1.58.23 2.75.11 3.04.74.8 1.18 1.82 1.18 3.07 0 4.4-2.69 5.36-5.25 5.65.41.36.78 1.06.78 2.13v3.16c0 .31.21.68.8.56C20.22 21.39 23.5 17.08 23.5 12 23.5 5.65 18.35.5 12 .5z"/></svg>',
     linkedin:     '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>',
     linkedinBtn:  '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>',
+    file:         '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="14" y2="17"/></svg>',
+    sparkle:      '<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l1.8 5.2L19 9l-5.2 1.8L12 16l-1.8-5.2L5 9l5.2-1.8L12 2z"/></svg>',
     /* Skill-card icons — lookup by config "icon" key. */
     skill: {
+      nlp:   '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v12H5.5L4 17.5V4z"/><line x1="8" y1="9" x2="16" y2="9"/><line x1="8" y1="12" x2="13" y2="12"/></svg>',
       graph: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><circle cx="4" cy="6" r="2"/><circle cx="4" cy="18" r="2"/><circle cx="20" cy="6" r="2"/><circle cx="20" cy="18" r="2"/><path d="M6 6l3 4M6 18l3-4M18 6l-3 4M18 18l-3-4"/></svg>',
       data:  '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v6c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 11v6c0 1.66 4 3 9 3s9-1.34 9-3v-6"/></svg>',
       grid:  '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><path d="M10 6.5h4M10 17.5h4M6.5 10v4M17.5 10v4"/></svg>',
@@ -57,10 +60,12 @@
   /* -------------------- nav -------------------- */
 
   // Sections that appear in the nav (order = display order).
-  const NAV_DESKTOP = ['about', 'skills', 'projects', 'research', 'experience'];
-  const NAV_MOBILE  = ['about', 'skills', 'projects', 'research', 'experience', 'education', 'contact'];
+  const NAV_DESKTOP = ['about', 'publications', 'interests', 'projects', 'experience'];
+  const NAV_MOBILE  = ['about', 'publications', 'interests', 'projects', 'skills', 'experience', 'education', 'contact'];
 
   function navLabel(id) {
+    if (id === 'publications') return 'Papers';
+    if (id === 'interests')    return 'Interests';
     return id.charAt(0).toUpperCase() + id.slice(1);
   }
 
@@ -93,15 +98,7 @@
 
   function renderHero() {
     const h = C.hero;
-
-    // Render the meta strip — supports two-strong items (e.g. "Research FSU · U. of Idaho").
-    const meta = h.meta.map(m => {
-      let inner = '';
-      if (m.rest && !m.strong)             inner = esc(m.rest);
-      else if (m.strong && !m.strong2)     inner = `<strong>${esc(m.strong)}</strong> ${esc(m.rest || '')}`;
-      else if (m.strong && m.strong2)      inner = `${esc(m.rest || '')}<strong>${esc(m.strong)}</strong> ${esc(m.trailing || '')}<strong>${esc(m.strong2)}</strong>`;
-      return `<span>${inner}</span>`;
-    }).join('');
+    const meta = h.meta.map(m => `<span><strong>${esc(m.strong)}</strong> ${esc(m.rest)}</span>`).join('');
 
     set('heroWrap', `
       <span class="hero-eyebrow"><span class="dot"></span> ${esc(h.eyebrow)}</span>
@@ -118,6 +115,26 @@
         </a>
       </div>
       <div class="hero-meta">${meta}</div>
+    `);
+  }
+
+  /* -------------------- news ribbon -------------------- */
+
+  function renderNews() {
+    if (!C.news || !C.news.items || !C.news.items.length) return;
+    const n = C.news;
+    const items = n.items.map(i => `
+      <a class="news-item" href="${esc(i.href || '#')}">
+        <span class="news-date mono">${esc(i.date)}</span>
+        <span class="news-text">${richText(i.text)}</span>
+      </a>
+    `).join('');
+
+    set('newsWrap', `
+      <div class="news-inner reveal">
+        <span class="news-label mono">${ICONS.sparkle} <span>${esc(n.label)}</span></span>
+        <div class="news-items">${items}</div>
+      </div>
     `);
   }
 
@@ -162,6 +179,77 @@
     `);
   }
 
+  /* -------------------- publications -------------------- */
+
+  function renderPublications() {
+    const p = C.publications;
+    if (!p || !p.items || !p.items.length) return;
+
+    const items = p.items.map((pub, i) => {
+      const highlights = (pub.highlights || []).map(h => `<li>${richText(h)}</li>`).join('');
+      const pills = (pub.pills || []).map(t => `<span class="pill">${esc(t)}</span>`).join('');
+      const links = (pub.links || []).map(l => {
+        const ic = l.kind === 'demo' ? ICONS.play
+                 : l.kind === 'pdf'  ? ICONS.file
+                 : ICONS.githubSm;
+        return `<a class="pub-link" href="${esc(l.href)}" target="_blank" rel="noopener">${ic} ${esc(l.label)}</a>`;
+      }).join('');
+
+      return `
+        <article class="pub reveal pub--${esc(pub.status)}">
+          <div class="pub-top">
+            <span class="pub-index mono">${String(i + 1).padStart(2, '0')}</span>
+            <span class="pub-status pub-status--${esc(pub.status)}">${esc(pub.statusLabel)}</span>
+            <span class="pub-venue mono">${esc(pub.venue)}</span>
+          </div>
+          <h3 class="pub-title">${esc(pub.title)}</h3>
+          <div class="pub-authors">${richText(pub.authors)}</div>
+          <p class="pub-body">${esc(pub.body)}</p>
+          ${highlights ? `<ul class="pub-highlights">${highlights}</ul>` : ''}
+          <div class="pub-foot">
+            <div class="pub-pills">${pills}</div>
+            <div class="pub-links">${links}</div>
+          </div>
+        </article>
+      `;
+    }).join('');
+
+    set('publicationsWrap', `
+      <div class="section-head reveal">
+        <div class="section-eyebrow"><span class="num">${esc(p.eyebrowNum)} /</span> Publications</div>
+        <h2>${esc(p.heading)}</h2>
+        <p>${esc(p.intro)}</p>
+      </div>
+      <div class="pub-list">${items}</div>
+    `);
+  }
+
+  /* -------------------- research interests -------------------- */
+
+  function renderInterests() {
+    const r = C.interests;
+    if (!r || !r.items || !r.items.length) return;
+
+    const items = r.items.map((it, i) => `
+      <div class="interest reveal">
+        <div class="interest-num mono">${String(i + 1).padStart(2, '0')}</div>
+        <div class="interest-body">
+          <h3>${esc(it.title)}</h3>
+          <p>${esc(it.body)}</p>
+        </div>
+      </div>
+    `).join('');
+
+    set('interestsWrap', `
+      <div class="section-head reveal">
+        <div class="section-eyebrow"><span class="num">${esc(r.eyebrowNum)} /</span> Research Interests</div>
+        <h2>${esc(r.heading)}</h2>
+        ${r.intro ? `<p>${esc(r.intro)}</p>` : ''}
+      </div>
+      <div class="interest-grid">${items}</div>
+    `);
+  }
+
   /* -------------------- skills -------------------- */
 
   function renderSkills() {
@@ -195,26 +283,30 @@
   function renderProjects() {
     const p = C.projects;
 
-    const items = p.items.map(it => `
-      <article class="proj reveal">
-        <div class="proj-tag-row">
-          <span class="proj-num mono">${esc(it.num)}</span>
-          <span>${esc(it.tag)}</span>
-          <span class="proj-domain">${esc(it.domain)}</span>
-        </div>
-        <h3>${esc(it.title)}</h3>
-        <p>${esc(it.body)}</p>
-        <div class="proj-foot">
-          <div class="proj-pills">
-            ${it.pills.map(t => `<span class="pill">${esc(t)}</span>`).join('')}
+    const items = p.items.map(it => {
+      const highlights = (it.highlights || []).map(h => `<li>${richText(h)}</li>`).join('');
+      return `
+        <article class="proj reveal">
+          <div class="proj-tag-row">
+            <span class="proj-num mono">${esc(it.num)}</span>
+            <span>${esc(it.tag)}</span>
+            <span class="proj-domain">${esc(it.domain)}</span>
           </div>
-          <a class="proj-link" href="${esc(it.link)}" target="_blank" rel="noopener">
-            ${ICONS.githubSm}
-            ${esc(it.linkLabel || 'Code')}
-          </a>
-        </div>
-      </article>
-    `).join('');
+          <h3>${esc(it.title)}</h3>
+          <p>${esc(it.body)}</p>
+          ${highlights ? `<ul class="proj-highlights">${highlights}</ul>` : ''}
+          <div class="proj-foot">
+            <div class="proj-pills">
+              ${it.pills.map(t => `<span class="pill">${esc(t)}</span>`).join('')}
+            </div>
+            <a class="proj-link" href="${esc(it.link)}" target="_blank" rel="noopener">
+              ${ICONS.githubSm}
+              ${esc(it.linkLabel || 'Code')}
+            </a>
+          </div>
+        </article>
+      `;
+    }).join('');
 
     set('projectsWrap', `
       <div class="section-head reveal">
@@ -226,45 +318,6 @@
     `);
   }
 
-  /* -------------------- research -------------------- */
-
-  function renderResearch() {
-    const r = C.research;
-
-    const items = r.items.map(it => {
-      const ctaHtml = it.cta
-        ? `<a class="btn btn-ghost btn-sm" href="${esc(it.cta.href)}">${ICONS.play} ${esc(it.cta.label)}</a>`
-        : '';
-      const pillsStyle = it.cta ? ' style="margin-bottom: 22px;"' : '';
-      return `
-        <article class="research reveal">
-          <div class="research-head">
-            <span>${esc(it.num)} · ${esc(it.track)}</span>
-            <span class="research-status">${esc(it.status)}</span>
-          </div>
-          <h3>${esc(it.title)}</h3>
-          <div class="research-meta">
-            ${esc(it.advisor)}<span class="sep">·</span>${esc(it.institution)}<span class="sep">·</span>${esc(it.when)}
-          </div>
-          <p>${esc(it.body)}</p>
-          <div class="pill-row"${pillsStyle}>
-            ${it.pills.map(t => `<span class="pill">${esc(t)}</span>`).join('')}
-          </div>
-          ${ctaHtml}
-        </article>
-      `;
-    }).join('');
-
-    set('researchWrap', `
-      <div class="section-head reveal">
-        <div class="section-eyebrow"><span class="num">${esc(r.eyebrowNum)} /</span> Research</div>
-        <h2>${esc(r.heading)}</h2>
-        <p>${esc(r.intro)}</p>
-      </div>
-      <div class="research-grid">${items}</div>
-    `);
-  }
-
   /* -------------------- experience -------------------- */
 
   function renderExperience() {
@@ -273,7 +326,7 @@
     const items = e.items.map(it => `
       <div class="tl-item">
         <div class="tl-time">${esc(it.when)}</div>
-        <h3>${esc(it.title)} <span class="at">— ${esc(it.company)}</span></h3>
+        <h3>${esc(it.title)} <span class="at">— ${esc(it.company)}</span>${it.place ? ` <span class="at">· ${esc(it.place)}</span>` : ''}</h3>
         <p>${esc(it.body)}</p>
         <div class="pill-row">
           ${it.pills.map(t => `<span class="pill dim">${esc(t)}</span>`).join('')}
@@ -299,7 +352,7 @@
       <article class="edu reveal">
         <div class="edu-head">
           <span class="deg">${esc(it.degree)}</span>
-          <span class="gpa">${esc(it.gpa)}</span>
+          ${it.gpa ? `<span class="gpa">${esc(it.gpa)}</span>` : ''}
         </div>
         <h3>${esc(it.school)}</h3>
         <div class="school">${esc(it.place)}</div>
@@ -359,10 +412,12 @@
   renderNav();
   renderHeroSocials();
   renderHero();
+  renderNews();
   renderAbout();
-  renderSkills();
+  renderPublications();
+  renderInterests();
   renderProjects();
-  renderResearch();
+  renderSkills();
   renderExperience();
   renderEducation();
   renderContact();

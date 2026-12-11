@@ -1,262 +1,307 @@
 /* ============================================================================
- * PORTFOLIO CONFIG — edit this file to customize your site.
+ * PORTFOLIO CONFIG — edit this file to change what the site says.
  *
- * Everything user-facing lives here: text, links, projects, skills, etc.
- * The rest of the site (CSS, render.js, interactions.js) reads from this.
+ * All user-facing text, links, projects, publications and news live here.
+ * CSS, render.js and interactions.js read from this file; you should rarely
+ * need to touch those unless you want to change layout or behavior.
  *
- * Tip: to change colors/fonts/spacing, edit assets/css/theme.css instead.
+ * Tip: to change colors / fonts / radii, edit assets/css/theme.css instead.
  * ==========================================================================*/
 
 window.PORTFOLIO_CONFIG = {
 
   /* ---------- META ---------- */
   meta: {
-    pageTitle: "Mohammad Arifur Rahman — ML Engineer & Researcher",
-    brandShort: "M",                              // letter shown inside the nav logo square
-    brandFull:  "Mohammad Arifur Rahman",         // full name shown in the nav
+    pageTitle: "Mohammad Arifur Rahman — ML Researcher & Engineer",
+    brandShort: "M",                                // letter in the nav logo square
+    brandFull:  "Mohammad Arifur Rahman",           // full name in the nav
   },
 
   /* ---------- HERO ---------- */
   hero: {
-    eyebrow:    "Available for ML Engineer & Research roles · 2026",
-    nameLine1:  "Mohammad Arifur",                // first line of giant heading
-    nameLine2:  "Rahman.",                        // second line — keep the period for the design
-    role:       "Machine Learning Engineer",      // role text (left of the accent)
-    roleAccent: "&",                              // accent character/word in teal
-    roleAfter:  "Researcher",                     // role text (right of the accent)
-    tagline:    "I build deep learning systems that work in production — and research the ones that don't exist yet. Focused on NLP, computer vision, time-series, and graph learning, with an emphasis on evaluation and trustworthy ML.",
+    eyebrow:    "Published ML Researcher · ICWL 2026 · Anderson University",
+    nameLine1:  "Mohammad Arifur",
+    nameLine2:  "Rahman.",
+    role:       "ML Researcher",
+    roleAccent: "&",
+    roleAfter:  "Engineer",
+    tagline:    "I work on trustworthy machine learning — adversarial robustness, auditable systems, and evaluation that survives real data. First-author at ICWL 2026 (Springer LNCS) with two preprints under review, and four years shipping ML in production.",
 
-    // Hero meta line — three short facts under the buttons
+    // Hero credibility strip under the buttons
     meta: [
-      { strong: "M.S. Computer Science",  rest: "· Anderson University" },
-      { strong: "4.00",                   rest: "/ 4.00 GPA" },
-      { rest:   "Research ",              strong: "FSU",                 trailing: "· ", strong2: "U. of Idaho" },
+      { strong: "1",    rest: "Peer-reviewed paper · ICWL 2026" },
+      { strong: "2",    rest: "Preprints under review" },
+      { strong: "4.00", rest: "/ 4.00 Graduate GPA" },
     ],
 
     // Buttons under the tagline
-    primaryCta:   { label: "View Projects",     href: "#projects" },
-    secondaryCta: { label: "Download Resume",   href: "https://drive.google.com/file/d/11M9uL5sfy8l-UAW1CEgSBXGriYVZleh4/view?usp=drive_link" },
+    primaryCta:   { label: "See Publications", href: "#publications" },
+    secondaryCta: { label: "Download Resume",  href: "assets/docs/Arifur-Rahman-Resume.pdf" },
   },
 
-  /* ---------- SOCIAL LINKS (top-right of hero & contact buttons) ---------- */
+  /* ---------- SOCIAL LINKS (hero + contact) ---------- */
   socials: {
     github:   "https://github.com/razon1494",
-    linkedin: "https://www.linkedin.com/in/arifur-rahman-ml",
+    linkedin: "https://www.linkedin.com/in/arif-ur-ml",
     email:    "rahman.arif.cse@gmail.com",
+  },
+
+  /* ---------- NEWS RIBBON (thin horizontal strip under the hero) ---------- */
+  news: {
+    label: "Latest",
+    items: [
+      { date: "DEC 2026", text: "EviSQL paper **accepted at ICWL 2026** (Springer LNCS).", href: "#publications" },
+      { date: "NOV 2026", text: "**STRESS-Test** AI-detector benchmark manuscript submitted.", href: "#publications" },
+      { date: "NOV 2026", text: "**Human-vs-LLM** adversarial robustness study submitted.", href: "#publications" },
+    ],
   },
 
   /* ---------- ABOUT ---------- */
   about: {
     eyebrowNum: "01",
-    heading:    "A practitioner, researcher, and builder.",
+    heading:    "Rigor first. Then shipping.",
 
-    // Avatar — set photo to a file path to use a photo, or leave null to show initials.
     avatar: {
-      photo:    "assets/images/rahman.jpeg",      // null to fall back to initials
+      photo:    "assets/images/rahman.jpeg",         // null → falls back to initials
       initials: "MR",
       location: "Anderson, SC · USA",
       note:     "Open to relocate",
     },
 
-    // Paragraphs — use **double asterisks** to emphasize text in white.
+    // Paragraphs — use **double asterisks** for white-bold emphasis.
     paragraphs: [
-      "I am a **Machine Learning Engineer and Researcher** focused on building, training, and evaluating deep learning systems on real-world data. My work spans **NLP, computer vision, time-series, and graph learning**, with a strong emphasis on production-readiness, evaluation, and trustworthy ML.",
-      "Currently completing my **M.S. in Computer Science at Anderson University** (GPA: 4.00/4.00) while collaborating on research with **Florida State University** and the **University of Idaho**. Prior to graduate study I shipped ML pipelines and backend services across three Bangladesh-based companies — including a recommendations stack at one of the country's largest e-commerce platforms.",
+      "I'm an **ML researcher and engineer** working on **trustworthy machine learning** — adversarial robustness, auditability, and evaluation that survives first contact with real data. My work spans **LLMs, NLP, Graph Neural Networks, and Privacy**, with a focus on finding where aggregate metrics lie and building systems that don't.",
+      "I'm finishing my **M.S. in Computer Science at Anderson University** (CGPA 4.00/4.00, Dec 2026) with a **first-author paper accepted at ICWL 2026 (Springer LNCS)** and two manuscripts under review. I collaborate on research with **Dr. Hasan M. Jamil (University of Idaho)**. Previously, four years shipping ML and backend services at **rokomari.com** — one of Bangladesh's largest e-commerce platforms.",
     ],
 
     stats: [
-      { value: "6",    unit: "+",      label: "YEARS BUILDING ML" },
-      { value: "2",                    label: "ACTIVE RESEARCH COLLABS" },
-      { value: "4.00", unit: " / 4",   label: "GRADUATE GPA" },
+      { value: "1",    label: "PEER-REVIEWED PAPER" },
+      { value: "2",    label: "PREPRINTS UNDER REVIEW" },
+      { value: "4.00", unit: " / 4", label: "GRADUATE GPA" },
     ],
   },
 
-  /* ---------- SKILLS ----------
-   * icon options: "graph" | "data" | "grid" | "tools" — see render.js to add more.
+  /* ---------- PUBLICATIONS (centerpiece) ----------
+   * status options: "accepted" | "under_review"
    */
-  skills: {
+  publications: {
     eyebrowNum: "02",
-    heading:    "Tools I reach for.",
-    intro:      "From research notebooks to production CUDA kernels — a working stack across deep learning, data engineering, and MLOps.",
+    heading:    "Published & under review.",
+    intro:      "One peer-reviewed publication and two preprints — all first-author work on evaluation, robustness, and auditability in ML systems.",
 
-    cards: [
+    items: [
       {
-        icon: "graph",
-        title: "Deep Learning",
-        countLabel: "04 frameworks",
-        items: ["PyTorch", "TensorFlow", "Keras", "HuggingFace"],
+        status: "accepted",
+        statusLabel: "Accepted",
+        venue:  "ICWL 2026 · Springer LNCS",
+        year:   "2026",
+        title:  "Auditable SQL Feedback Through Evidence-Gated Misconception Diagnosis",
+        authors: "**Mohammad Arifur Rahman**, Hasan M. Jamil",
+        venueLong: "25th International Conference on Web-Based Learning (ICWL 2026), Lecture Notes in Computer Science, Springer, 2026.",
+        body:   "EviSQL — a 10-rule misconception taxonomy grounded in empirical studies of SQL learning. Two-tier diagnosis: AST analysis proposes a diagnosis, an execution-based evidence gate releases it only when the query confirms it. Feedback is rule-traceable, not LLM-generated.",
+        highlights: [
+          "0 / 357 correct-but-different solutions falsely flagged (vs. 11.8% for structure-only)",
+          "99.6% of 547 corrupted queries diagnosed",
+          "Attribution precision raised from 93.5% → 99.8%",
+        ],
+        pills:  ["NLP", "EdTech", "Evaluation", "AST"],
+        links: [
+          { label: "Code",      href: "https://github.com/razon1494", kind: "code" },
+          { label: "Live Demo", href: "https://sql-query-feedback-system.onrender.com/", kind: "demo" },
+        ],
       },
       {
-        icon: "data",
-        title: "ML & Data",
-        countLabel: "05 libs",
-        items: ["scikit-learn", "XGBoost", "pandas", "Spark", "Optuna"],
+        status: "under_review",
+        statusLabel: "Under Review",
+        venue:  "Preprint · 2026",
+        year:   "2026",
+        title:  "Analysis of Human vs. LLM-Generated Text — An Adversarial Robustness Study",
+        authors: "**Mohammad Arifur Rahman**, et al.",
+        venueLong: "Manuscript submitted for publication (preprint).",
+        body:   "Showed that aggregate F1 hides detector failure on hard examples. Traced the failure mechanism with SHAP attribution and SBERT embeddings — the collapse is surface-level, not semantic. Confirmed across 3 paraphrasers (Llama-3.1-8B, Mistral-7B, NLLB-200) and 4 hardness measures with 20-seed paired bootstrap CIs.",
+        highlights: [
+          "TF-IDF detector F1 fell 0.923 → 0.336 under paraphrase",
+          "RoBERTa dropped only 0.080 — a 7× gap aggregate reporting misses",
+          "Semantic separability erodes 21% while F1 drops 64%",
+        ],
+        pills:  ["NLP", "Adversarial", "Robustness", "SHAP"],
+        links: [
+          { label: "Code", href: "https://github.com/razon1494", kind: "code" },
+        ],
       },
       {
-        icon: "grid",
-        title: "Architectures",
-        countLabel: "05 families",
-        items: ["CNNs", "Transformers", "GNNs", "TCN", "LSTM"],
+        status: "under_review",
+        statusLabel: "Under Review",
+        venue:  "Preprint · 2026",
+        year:   "2026",
+        title:  "STRESS-Test — A Reliability Benchmark for AI-Generated-Text Detectors",
+        authors: "**Mohammad Arifur Rahman**, et al.",
+        venueLong: "Manuscript submitted for publication (preprint).",
+        body:   "Open-source benchmark of 7 AI-text-detector families under 15 real-world transformations on 5,294 texts from 10 countries. Surfaces two failures AUROC-based benchmarks miss: clean-vs-robust rank reversal, and a fairness gap that penalizes non-native English writers.",
+        highlights: [
+          "97.7% clean TPR → 46.7% worst case at fixed 1% FPR",
+          "False-accusation rate 5–8× higher on grammar-corrected non-native text",
+          "Bias tracks text predictability, not nativeness",
+        ],
+        pills:  ["NLP", "Benchmark", "Fairness", "Trustworthy ML"],
+        links: [
+          { label: "Code", href: "https://github.com/razon1494", kind: "code" },
+        ],
       },
-      {
-        icon: "tools",
-        title: "Tools",
-        countLabel: "07 platforms",
-        items: ["Python", "Docker", "CUDA", "SQL", "Git", "R", "Java"],
-      },
+    ],
+  },
+
+  /* ---------- RESEARCH INTERESTS ---------- */
+  interests: {
+    eyebrowNum: "03",
+    heading: "Research interests.",
+    intro:   "Where I spend my research time — what I read, build, and publish about.",
+    items: [
+      { title: "LLMs & NLP",                     body: "Fine-tuning, prompting, adversarial robustness, machine-generated text detection." },
+      { title: "Trustworthy AI & Robust ML",     body: "Evaluation that survives distribution shift, calibration, and auditability." },
+      { title: "Privacy, Security & Safety",     body: "Membership inference, DP-SGD, model fingerprinting, ownership verification." },
+      { title: "RAG & Graph-RAG",                body: "Retrieval-augmented generation grounded in structured knowledge." },
+      { title: "GNNs & Knowledge Graphs",        body: "Graph neural networks, graph mining, knowledge-graph reasoning." },
     ],
   },
 
   /* ---------- PROJECTS ---------- */
   projects: {
-    eyebrowNum: "03",
-    heading:    "Six builds, six domains.",
-    intro:      "End-to-end deep learning systems — from biomedical signals to edge inference. Each ships with reproducible training, ablation, and deployment.",
+    eyebrowNum: "04",
+    heading:    "Selected projects.",
+    intro:      "Reproducible PyTorch systems with ablations, confidence intervals, and interpretability — the same code the papers run on.",
 
     items: [
       {
         num: "P-01",
-        tag: "Biomedical · Time-series",
-        domain: "Signal",
-        title: "CardioNet — ECG Arrhythmia Detection",
-        body:  "Multi-Scale TCN + Transformer for 5-class arrhythmia classification on the MIT-BIH dataset. Strong recall on minority classes via class-balanced focal loss.",
-        pills: ["PyTorch", "TCN", "Transformer", "Biomedical"],
+        tag: "Vision-Language · Domain Generalization",
+        domain: "CLIP",
+        title: "Prompt Learning under Domain Shift — CLIP + CoOp",
+        body:  "CoOp soft-prompt learning on CLIP ViT-B/16 (custom text encoder verified to exact parity with CLIP's). Leave-one-domain-out evaluation on PACS and OfficeHome with 3 seeds and bootstrap 95% CIs.",
+        highlights: [
+          "OfficeHome 84.0% vs. 82.8% zero-shot",
+          "PACS sketch 87.8% vs. 89.4% — learned prompts overfit source style",
+          "Per-domain slices reveal failure modes aggregate accuracy hides",
+        ],
+        pills: ["CLIP", "CoOp", "Domain Gen", "PyTorch"],
         link:  "https://github.com/razon1494",
         linkLabel: "Code",
       },
       {
         num: "P-02",
-        tag: "Computer Vision · Healthcare",
-        domain: "Vision",
-        title: "Chest X-Ray Pneumonia Detection",
-        body:  "ResNet50 fine-tuned with CutMix augmentation, deployed as a Flask REST API with Grad-CAM overlays for radiologist sanity-checks.",
-        pills: ["ResNet50", "Transfer Learning", "Flask", "CV"],
+        tag: "Privacy · NLP",
+        domain: "Privacy",
+        title: "Membership Inference Attacks on BERT & GPT-2",
+        body:  "Black-box and shadow-model membership-inference attacks against fine-tuned BERT and GPT-2 classifiers. Quantified privacy leakage across model size, training-data overlap, and decoding temperature; benchmarked DP-SGD as a defense.",
+        highlights: [
+          "Attacks on BERT & GPT-2 with shadow-model training",
+          "DP-SGD defense evaluated across ε values",
+          "Privacy-utility curve for deployment decisions",
+        ],
+        pills: ["BERT", "GPT-2", "DP-SGD", "Privacy"],
         link:  "https://github.com/razon1494",
         linkLabel: "Code",
       },
       {
         num: "P-03",
-        tag: "NLP · Trustworthy ML",
-        domain: "NLP",
-        title: "LLM-Generated Text Detection",
-        body:  "BERT/RoBERTa fine-tuned with adversarial training to stay robust against GPT-4 and LLaMA paraphrase attacks, evaluated on out-of-distribution generators.",
-        pills: ["BERT", "RoBERTa", "NLP", "Adversarial"],
+        tag: "Graph Learning · Trustworthy ML",
+        domain: "GNN",
+        title: "GNN Ownership Verification — Structure-Aware Fingerprints",
+        body:  "Structure-Aware Fingerprints (SAF) — motif- and role-based fingerprints for black-box ownership verification of GNNs, built to stay robust to model-extraction attacks. Reproducible PyTorch experiments with controlled ablations.",
+        highlights: [
+          "Motif + role-level structural signatures",
+          "Robust to extraction-attack re-training",
+          "Transferability studied across architectures",
+        ],
+        pills: ["GNN", "Fingerprinting", "Trustworthy ML", "PyTorch"],
         link:  "https://github.com/razon1494",
         linkLabel: "Code",
       },
       {
         num: "P-04",
-        tag: "Tabular · Healthcare",
-        domain: "Health",
-        title: "Heart Disease Risk Prediction",
-        body:  "Calibrated DNN with SMOTE for class imbalance, benchmarked head-to-head against XGBoost & Random Forest on UCI Cleveland — calibration via Platt scaling.",
-        pills: ["DNN", "SMOTE", "XGBoost", "Healthcare"],
-        link:  "https://github.com/razon1494",
-        linkLabel: "Code",
-      },
-      {
-        num: "P-05",
-        tag: "Privacy · NLP",
-        domain: "Privacy",
-        title: "Membership Inference Attacks on NLP",
-        body:  "Shadow-model attacks evaluated against BERT & GPT-2, with DP-SGD as defense and a privacy-utility curve across ε values.",
-        pills: ["Privacy", "Trustworthy ML", "BERT", "GPT-2"],
-        link:  "https://github.com/razon1494",
-        linkLabel: "Code",
-      },
-      {
-        num: "P-06",
-        tag: "Edge · Computer Vision",
-        domain: "Edge",
-        title: "Edge Facial Recognition — Raspberry Pi",
-        body:  "FaceNet + TFLite real-time pipeline with MTCNN alignment. End-to-end inference under 150ms on a Pi 4 — quantized + cached embeddings.",
-        pills: ["FaceNet", "TFLite", "Edge AI", "OpenCV"],
+        tag: "Biomedical · Time-Series",
+        domain: "Signal",
+        title: "CardioNet — ECG Arrhythmia Detection",
+        body:  "Multi-Scale Dilated TCN + Pre-LayerNorm Transformer with SE attention for 5-class ECG arrhythmia detection on MIT-BIH (110K+ annotated beats). Focal loss, mixed-precision training, Grad-CAM interpretability — config-driven PyTorch codebase (~1,900 lines).",
+        highlights: [
+          "MIT-BIH, 110K+ annotated beats, 5 classes",
+          "Multi-Scale TCN + Transformer + SE attention",
+          "Focal loss, AMP, Grad-CAM interpretability",
+        ],
+        pills: ["PyTorch", "TCN", "Transformer", "AMP"],
         link:  "https://github.com/razon1494",
         linkLabel: "Code",
       },
     ],
   },
 
-  /* ---------- RESEARCH ---------- */
-  research: {
-    eyebrowNum: "04",
-    heading:    "Active research collaborations.",
-    intro:      "Two ongoing investigations — graph neural network ownership verification, and SQL learning diagnostics with a manuscript in prep.",
+  /* ---------- SKILLS (grouped per resume) ---------- */
+  skills: {
+    eyebrowNum: "05",
+    heading:    "Technical stack.",
+    intro:      "Working stack across deep learning, NLP, and statistical ML — from research notebooks to production inference.",
 
-    items: [
+    cards: [
       {
-        num: "R-01",
-        track: "Graph Learning",
-        status: "In Progress",
-        title: "GNN Ownership Verification",
-        advisor: "Dr. Yushun Dong",
-        institution: "Florida State University",
-        when: "Aug 2025 – Present",
-        body: "Designing structure-aware fingerprints for black-box GNN ownership verification, robust to model-extraction attacks. Studying transferability of fingerprints across architectures and graph distributions.",
-        pills: ["GNN", "Trustworthy ML", "Graph Learning"],
-        cta: null,                                  // optional { label, href }
+        icon: "nlp",
+        title: "NLP & LLMs",
+        countLabel: "07 areas",
+        items: ["LLM Fine-Tuning", "Prompting", "Text Classification", "MGT Detection", "Adversarial Robustness", "Contextual Embeddings", "Membership Inference"],
       },
       {
-        num: "R-02",
-        track: "NLP · EdTech",
-        status: "Manuscript · IEEE TLT",
-        title: "SQL Query Feedback & Misconception Diagnostics",
-        advisor: "Dr. Hasan Jamil",
-        institution: "University of Idaho",
-        when: "Apr 2025 – Present",
-        body: "A 10-type misconception taxonomy combining AST diffing with live execution to give targeted feedback on student SQL queries. First-author manuscript in preparation for IEEE Transactions on Learning Technologies.",
-        pills: ["NLP", "SQL", "EdTech", "IEEE TLT"],
-        cta: { label: "Live Demo", href: "https://sql-query-feedback-system.onrender.com/" },
+        icon: "graph",
+        title: "Deep Learning",
+        countLabel: "10 families",
+        items: ["Transformers (BERT, RoBERTa, GPT-2)", "CNNs (ResNet, EfficientNet)", "LSTMs", "GNNs (GCN, GraphSAGE, GAT)", "Dilated TCN", "Attention", "Transfer Learning", "AMP", "Grad-CAM", "Fine-Tuning"],
+      },
+      {
+        icon: "data",
+        title: "ML & Data",
+        countLabel: "10 methods",
+        items: ["XGBoost", "Random Forest", "Logistic Regression", "SMOTE", "K-Fold CV", "ROC-AUC", "Calibration", "Bootstrap CIs", "SHAP", "Optuna"],
+      },
+      {
+        icon: "tools",
+        title: "Libraries & Tools",
+        countLabel: "14 tools",
+        items: ["PyTorch", "TensorFlow", "HuggingFace", "Scikit-learn", "CUDA/AMP", "Pandas", "NumPy", "SciPy", "Matplotlib", "SQL", "Flask", "Git", "Docker", "Jupyter"],
       },
     ],
   },
 
   /* ---------- EXPERIENCE ---------- */
   experience: {
-    eyebrowNum: "05",
-    heading:    "Three years of shipping software & ML.",
+    eyebrowNum: "06",
+    heading:    "Industry experience.",
 
     items: [
       {
-        when: "AUG 2023 — JUL 2024",
-        title: "Software Engineer",
+        when:    "AUG 2020 — JUL 2024",
+        title:   "Software Engineer",
         company: "rokomari.com",
-        body: "Built ML pipelines for product recommendations and customer profiling at one of Bangladesh's largest e-commerce platforms. Owned offline evaluation, feature stores, and A/B telemetry hooks.",
-        pills: ["Recommendations", "Customer Profiling", "Python"],
-      },
-      {
-        when: "NOV 2021 — JUL 2023",
-        title: "Sr. Software Engineer",
-        company: "Intellifriend",
-        body: "Predictive modeling on behavioral telemetry inside an AI productivity platform. Shipped models for engagement scoring, churn risk, and habit prediction to thousands of users.",
-        pills: ["Predictive Modeling", "Behavioral Analytics", "AI Productivity"],
-      },
-      {
-        when: "NOV 2020 — NOV 2021",
-        title: "Software Engineer",
-        company: "Life & Color",
-        body: "Scalable Python & Java services powering customer-facing web platforms. Worked across the full stack from API design to deployment.",
-        pills: ["Python", "Java", "Backend"],
+        place:   "Dhaka, Bangladesh",
+        body:    "Built data-driven ML pipelines for customer behavior analysis at one of Bangladesh's largest e-commerce platforms, using large-scale transactional data. Developed and evaluated predictive models for customer profiling and recommendation quality, with emphasis on feature engineering and model evaluation.",
+        pills:   ["ML Pipelines", "Recommendations", "Customer Profiling", "Python"],
       },
     ],
   },
 
   /* ---------- EDUCATION ---------- */
   education: {
-    eyebrowNum: "06",
-    heading:    "Two degrees, two continents.",
+    eyebrowNum: "07",
+    heading:    "Education.",
 
     items: [
       {
         degree: "M.S. Computer Science",
-        gpa:    "GPA 4.00 / 4.00",
+        gpa:    "CGPA 4.00 / 4.00",
         school: "Anderson University",
         place:  "South Carolina, USA",
         when:   "Expected Dec 2026",
       },
       {
         degree: "B.Sc. Computer Science & Engineering",
-        gpa:    "Major GPA 3.62",
+        gpa:    "",
         school: "North South University",
         place:  "Dhaka, Bangladesh",
         when:   "Graduated Oct 2020",
@@ -264,18 +309,19 @@ window.PORTFOLIO_CONFIG = {
     ],
   },
 
-  /* ---------- CONTACT ---------- */
+  /* ---------- CONTACT (neutral — no "looking for X") ---------- */
   contact: {
+    eyebrowNum: "08",
     headingBefore: "Let's ",
-    headingAccent: "build",
-    headingAfter:  " something together.",
-    body: "Open to **ML Engineer**, **Applied Scientist**, **Research Engineer**, and **Data Scientist** roles — and PhD opportunities starting 2027.",
-    availability: "Currently available · Replies within 24 hours",
+    headingAccent: "talk",
+    headingAfter:  ".",
+    body: "Always happy to discuss research, collaboration, or interesting problems in trustworthy ML. The fastest way to reach me is email — I reply within a day.",
+    availability: "Open to conversations · Replies within 24 hours",
   },
 
   /* ---------- FOOTER ---------- */
   footer: {
     left:  "© 2026 Mohammad Arifur Rahman",
-    right: "Built with care · Inter · 0F172A → 00B4A6",
+    right: "Built with care · Anderson, SC",
   },
 };
