@@ -37,6 +37,11 @@ window.PORTFOLIO_CONFIG = {
     // Buttons under the tagline
     primaryCta:   { label: "See Publications", href: "#publications" },
     secondaryCta: { label: "Resume",  href: "assets/docs/Arifur-Rahman-Resume.pdf" },
+
+    // Portrait in the hero (right column on desktop, above text on mobile).
+    // Set photo to null to hide and fall back to a text-only hero.
+    photo:    "assets/images/rahman.jpeg",
+    photoAlt: "Mohammad Arifur Rahman",
   },
 
   /* ---------- SOCIAL LINKS (hero + contact) ----------

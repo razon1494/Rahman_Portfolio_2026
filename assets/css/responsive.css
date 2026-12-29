@@ -30,6 +30,20 @@
   /* Push hero socials down so they don't sit under the nav */
   .hero-socials { top: auto; bottom: 28px; right: 28px; }
 
+  /* Stack hero portrait above the text so the photo greets visitors first */
+  #heroWrap.has-portrait {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    justify-items: center;
+    text-align: center;
+  }
+  #heroWrap.has-portrait .hero-text { order: 2; }
+  #heroWrap.has-portrait .hero-portrait { order: 1; }
+  #heroWrap.has-portrait .hero-tag { margin-left: auto; margin-right: auto; }
+  #heroWrap.has-portrait .hero-cta { justify-content: center; }
+  #heroWrap.has-portrait .hero-meta { justify-content: center; }
+  #heroWrap.has-portrait .hero-portrait-ring { max-width: 240px; }
+
   /* Stack about layout */
   .about        { grid-template-columns: 1fr; gap: 40px; }
   .avatar-stack { flex-direction: row; align-items: center; justify-content: flex-start; gap: 24px; }
@@ -113,6 +127,10 @@
   /* Hero socials: hide on small screens to keep things clean
      (LinkedIn / GitHub / email all reachable via the contact section) */
   .hero-socials { display: none; }
+
+  /* Portrait: smaller on mobile so it doesn't dominate the viewport */
+  #heroWrap.has-portrait .hero-portrait-ring { max-width: 180px; }
+  #heroWrap.has-portrait { gap: 28px; }
 
   /* Hide the scroll hint — too cluttered on mobile */
   .scroll-hint { display: none; }

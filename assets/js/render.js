@@ -116,22 +116,40 @@
     const h = C.hero;
     const meta = h.meta.map(m => `<span><strong>${esc(m.strong)}</strong> ${esc(m.rest)}</span>`).join('');
 
-    set('heroWrap', `
-      <span class="hero-eyebrow"><span class="dot"></span> ${esc(h.eyebrow)}</span>
-      <h1>${esc(h.nameLine1)}<br/>${esc(h.nameLine2)}</h1>
-      <p class="hero-role">${esc(h.role)} <span class="accent">${esc(h.roleAccent)}</span> ${esc(h.roleAfter)}</p>
-      <p class="hero-tag">${esc(h.tagline)}</p>
-      <div class="hero-cta">
-        <a href="${esc(h.primaryCta.href)}" class="btn btn-primary">
-          ${esc(h.primaryCta.label)} ${ICONS.arrowRight}
-        </a>
-        <a href="${esc(h.secondaryCta.href)}" class="btn btn-ghost" target="_blank" rel="noopener" id="resumeBtn">
-          ${ICONS.download}
-          ${esc(h.secondaryCta.label)}
-        </a>
+    const text = `
+      <div class="hero-text">
+        <span class="hero-eyebrow"><span class="dot"></span> ${esc(h.eyebrow)}</span>
+        <h1>${esc(h.nameLine1)}<br/>${esc(h.nameLine2)}</h1>
+        <p class="hero-role">${esc(h.role)} <span class="accent">${esc(h.roleAccent)}</span> ${esc(h.roleAfter)}</p>
+        <p class="hero-tag">${esc(h.tagline)}</p>
+        <div class="hero-cta">
+          <a href="${esc(h.primaryCta.href)}" class="btn btn-primary">
+            ${esc(h.primaryCta.label)} ${ICONS.arrowRight}
+          </a>
+          <a href="${esc(h.secondaryCta.href)}" class="btn btn-ghost" target="_blank" rel="noopener" id="resumeBtn">
+            ${ICONS.download}
+            ${esc(h.secondaryCta.label)}
+          </a>
+        </div>
+        <div class="hero-meta">${meta}</div>
       </div>
-      <div class="hero-meta">${meta}</div>
-    `);
+    `;
+
+    const portrait = h.photo
+      ? `
+        <div class="hero-portrait">
+          <div class="hero-portrait-ring">
+            <img src="${esc(h.photo)}" alt="${esc(h.photoAlt || C.meta.brandFull)}" />
+          </div>
+        </div>
+      `
+      : '';
+
+    const wrap = document.getElementById('heroWrap');
+    if (wrap) {
+      wrap.classList.toggle('has-portrait', !!h.photo);
+      wrap.innerHTML = text + portrait;
+    }
   }
 
   /* -------------------- news ribbon -------------------- */
